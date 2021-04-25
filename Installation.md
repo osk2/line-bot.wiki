@@ -1,4 +1,4 @@
-# via HACS
+# Via HACS
 Install `line-bot` via HACS is recommended.
 
 # Manually
